@@ -19,10 +19,13 @@ If you have long wdphase=4 I expect it is a windows platform and you need an upg
 to a mininal supported version.
 
 simple usage:    
-##class(z.dbcopy).copyfun(olddbdir,newdbdir,OnLineSwitch,PassTimeLimit,PassNumberLimit)  
+do ##class(z.dbcopy).copyfun(olddbdir,newdbdir,OnLineSwitch,PassTimeLimit,PassNumberLimit)  
 It is wrapper for more common copy() object method behavior of which might be changed
 by defining callbacks to your code.  
 
-See class documatic.
+do ##class(z.dbcopy).dlg()  
+Simple dialog in terminal to points old and new database dirs and some other settings.  
+
+class documatic has additional info.
 
 
