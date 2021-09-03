@@ -1,4 +1,4 @@
-Installation: load bin/z.dbcopy.xml into %SYS namespace what is loading deployed z.dbcopy class.  
+Installation: load bin/z.dbcopy.xml into %SYS namespace what is loading partially deployed z.dbcopy class.  
 
 Usage: sometimes there is a need to move a database from one mount point to another
 but this requires a copy database as a file and switch the database from the old location to new.
