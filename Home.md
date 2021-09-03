@@ -1,9 +1,9 @@
 Installation: load bin/z.dbcopy.xml into %SYS namespace what is loading deployed z.dbcopy class.  
 
 Usage: sometimes there is a need to move a database from one mount point to another
-but this requires a copy database as a file and switch the database from the old location to new
-with another side applications hosted on instance needs to have minimal possible downtime. 
-This is a case of usage.
+but this requires a copy database as a file and switch the database from the old location to new.
+With another side applications hosted on instance needs to have minimal possible downtime. 
+This is the case of usage.
 
 Algorithm: similar to dirty file copy + incremental backup.
 But there is no backup file. Updated blocks are copied from an old database to a new one without
